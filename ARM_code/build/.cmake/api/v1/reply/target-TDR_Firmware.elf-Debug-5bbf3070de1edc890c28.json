@@ -1,0 +1,338 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "TDR_Firmware.elf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 44,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 9,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m3 -mthumb -mfloat-abi=soft -O2 -ffunction-sections -fdata-sections"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/cmsis/cm3/core_support/gmd"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/cmsis/cm3/device_support"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/drivers/inc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/middlewares"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/template"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				0,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m3 -mthumb -mfloat-abi=soft -O2 -ffunction-sections -fdata-sections -x assembler-with-cpp"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/cmsis/cm3/core_support/gmd"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/cmsis/cm3/device_support"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/drivers/inc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/middlewares"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/template"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"id" : "TDR_Firmware.elf::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-mcpu=cortex-m3 -mthumb -mfloat-abi=soft -O2 -ffunction-sections -fdata-sections",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-T F:/_git_project/Panguan-Z-Pen/V1/ARM_code/library/libraries/cmsis/cm3/device_support/startup/gmd/linker/gw1ns4c_flash.ld -Wl,-Map=TDR_Firmware.map -Wl,--gc-sections --specs=nano.specs",
+				"role" : "flags"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "TDR_Firmware.elf",
+	"nameOnDisk" : "TDR_Firmware.elf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/cmsis/cm3/core_support/gmd/core_cm3.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "library/libraries/cmsis/cm3/device_support/startup/gmd/startup_gw1ns4c.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/cmsis/cm3/device_support/system_gw1ns4c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_gpio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_i2c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_misc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_rtc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_spi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_syscon.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_timer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/libraries/drivers/src/gw1ns4c_wdog.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/template/gw1ns4c_it.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/template/main.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/delay/delay.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/dmm/malloc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/gpio/gpio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/hyper_ram/hyper_ram.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/psram/psram.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/spi_flash/spi_flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/uart/gmd/retarget.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/uart/mdk/retarget.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "library/middlewares/uart/uart.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

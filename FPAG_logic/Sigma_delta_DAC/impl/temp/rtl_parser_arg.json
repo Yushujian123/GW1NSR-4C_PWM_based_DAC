@@ -1,0 +1,29 @@
+{
+ "Device" : "GW1NSR-4C",
+ "Files" : [
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_empu/gowin_empu.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_sdpb/gowin_sdpb.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_pllvr/gowin_pllvr.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

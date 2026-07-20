@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "twixi.cmake",
+        "marus25.cortex-debug",
+        "zixuanwang.linkerscript"
+    ]
+}

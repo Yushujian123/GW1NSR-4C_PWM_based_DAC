@@ -1,0 +1,40 @@
+{
+    // ==========================================
+    // 1. CMake 核心行为控制 (解决你刚才的报错)
+    // ==========================================
+    
+    // 强制 CMake 读取你的交叉编译“护照”
+    "cmake.configureArgs": [
+        "-DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/arm-gcc-toolchain.cmake"
+    ],
+    
+    // 强制替换编译引擎！
+    // 你的日志里报错说 "spawn ninja ENOENT"，是因为插件默认用 Ninja 但你没装。
+    // 既然你用的是 EIDE 带的工具链，通常里面包含的是标准的 make.exe，所以强制使用 Unix Makefiles。
+    // (如果你后续编译报错找不到 make，可以把这里改成 "MinGW Makefiles")
+    "cmake.generator": "Unix Makefiles",
+    
+    // 打开项目时自动尝试配置 (省去手动敲命令)
+    "cmake.configureOnOpen": true,
+
+
+    // ==========================================
+    // 2. C/C++ 代码提示联动
+    // ==========================================
+    
+    // 这一句价值千金：让底层的 C/C++ 插件认 CMake 做大哥。
+    // 以后你的头文件路径全部由 CMakeLists.txt 里的 include_directories 自动传递，再也不用手动配 includePath 了！
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+
+
+    // ==========================================
+    // 3. 界面清爽化 (眼不见为净)
+    // ==========================================
+    
+    // 在左侧文件树中隐藏这些不需要手改的编译垃圾文件
+    "files.exclude": {
+        "**/.git": true,
+        "**/build": true,
+        "**/.eide": true
+    }
+}
