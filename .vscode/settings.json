@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "F:/_git_project/GW1NSR-4C_PWM_based_DAC/ARM_code",
+
+    
+    // 告诉插件，编译产生的 build 文件夹也要放在 ARM_code 目录下
+    "cmake.buildDirectory": "${workspaceFolder}/ARM_code/build",
+    "cmake.generator": "Unix Makefiles"
+}

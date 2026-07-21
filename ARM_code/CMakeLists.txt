@@ -1,8 +1,15 @@
 # 指定 CMake 最低版本
 cmake_minimum_required(VERSION 3.15)
 
+
+set(CMAKE_C_COMPILER_WORKS TRUE)
+set(CMAKE_CXX_COMPILER_WORKS TRUE)
+set(CMAKE_ASM_COMPILER_WORKS TRUE)
+
+
+include("arm-gcc-toolchain.cmake")
 # 定义你的工程名字 (随意改，这里叫 Segma-delat DAC)
-project(Segma-delat_DAC C CXX ASM)
+project(Segma_delat_DAC C CXX ASM)
 
 # 1. 告诉 CMake 你的头文件 (.h) 都在哪里
 # (后面写 C 代码时，#include 就不需要写一长串路径了)
@@ -11,8 +18,8 @@ include_directories(
     "library/libraries/cmsis/cm3/device_support"
     "library/libraries/drivers/inc"
     # 中间件头文件路径（不包含 3rd_party 子目录）
-    "library/middlewares"
-
+    "library/middlewares/delay"
+    "library/middlewares/uart"
     "library/template"
 
     # TDR 应用层头文件路径

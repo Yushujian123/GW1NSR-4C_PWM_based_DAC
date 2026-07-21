@@ -145,8 +145,8 @@ void SysTick_Handler(void)
 void USER_INT0_Handler(void)
 {
     /* 调用 TDR FPGA 接口层的 ISR 处理函数 */
-    extern void tdr_fpga_isr_handler(void);
-    tdr_fpga_isr_handler();
+    // extern void tdr_fpga_isr_handler(void);
+    // tdr_fpga_isr_handler();
 }
 
 /**

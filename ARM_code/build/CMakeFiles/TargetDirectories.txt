@@ -1,0 +1,3 @@
+F:/_git_project/GW1NSR-4C_PWM_based_DAC/ARM_code/build/CMakeFiles/Segma_delat_DAC.elf.dir
+F:/_git_project/GW1NSR-4C_PWM_based_DAC/ARM_code/build/CMakeFiles/edit_cache.dir
+F:/_git_project/GW1NSR-4C_PWM_based_DAC/ARM_code/build/CMakeFiles/rebuild_cache.dir

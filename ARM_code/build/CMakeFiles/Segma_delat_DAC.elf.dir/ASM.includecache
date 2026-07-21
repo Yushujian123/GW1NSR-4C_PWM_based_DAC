@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+F:/_git_project/GW1NSR-4C_PWM_based_DAC/ARM_code/library/libraries/cmsis/cm3/device_support/startup/gmd/startup_gw1ns4c.S
+
