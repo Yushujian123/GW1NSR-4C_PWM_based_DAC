@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW1NSR-4C" package="QFN48P" speed="6" partNumber="GW1NSR-LV4CQN48PC6/I5"/>
+    <FileList>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\gowin_empu\gowin_empu.v" type="verilog"/>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\gowin_pllvr\gowin_pllvr.v" type="verilog"/>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\gowin_sdpb\gowin_sdpb.v" type="verilog"/>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\top.v" type="verilog"/>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\dds_engine.v" type="verilog"/>
+        <File path="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\src\sigma_delta_2nd.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="50.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\gwsynthesis\Sigma_delta_DAC.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="vcc" value="1.2"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

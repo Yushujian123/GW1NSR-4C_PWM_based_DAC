@@ -2,11 +2,11 @@
  "Device" : "GW1NSR-4C",
  "Files" : [
   {
-   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_empu/gowin_empu.v",
    "Type" : "verilog"
   },
   {
-   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_empu/gowin_empu.v",
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_pllvr/gowin_pllvr.v",
    "Type" : "verilog"
   },
   {
@@ -14,7 +14,15 @@
    "Type" : "verilog"
   },
   {
-   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_pllvr/gowin_pllvr.v",
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/dds_engine.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/sigma_delta_2nd.v",
    "Type" : "verilog"
   }
  ],

@@ -1,15 +1,15 @@
 [
  {
   "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
-  "InstLine" : 1,
+  "InstLine" : 7,
   "InstName" : "top",
   "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
-  "ModuleLine" : 1,
+  "ModuleLine" : 7,
   "ModuleName" : "top",
   "SubInsts" : [
    {
     "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
-    "InstLine" : 17,
+    "InstLine" : 43,
     "InstName" : "M3_hardcore",
     "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_empu/gowin_empu.v",
     "ModuleLine" : 9,
@@ -17,7 +17,7 @@
    },
    {
     "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
-    "InstLine" : 10,
+    "InstLine" : 28,
     "InstName" : "clock_pll",
     "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_pllvr/gowin_pllvr.v",
     "ModuleLine" : 9,
@@ -25,11 +25,27 @@
    },
    {
     "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
-    "InstLine" : 59,
+    "InstLine" : 156,
     "InstName" : "DAC_Wave_data",
     "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/gowin_sdpb/gowin_sdpb.v",
     "ModuleLine" : 9,
     "ModuleName" : "Gowin_SDPB"
+   },
+   {
+    "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
+    "InstLine" : 175,
+    "InstName" : "dds1",
+    "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/dds_engine.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "dds_engine"
+   },
+   {
+    "InstFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/top.v",
+    "InstLine" : 208,
+    "InstName" : "dac1",
+    "ModuleFile" : "F:/_git_project/GW1NSR-4C_PWM_based_DAC/FPAG_logic/Sigma_delta_DAC/src/sigma_delta_2nd.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "sigma_delta_2nd"
    }
   ]
  }

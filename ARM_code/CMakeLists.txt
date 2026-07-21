@@ -1,8 +1,8 @@
 # 指定 CMake 最低版本
 cmake_minimum_required(VERSION 3.15)
 
-# 定义你的工程名字 (随意改，这里叫 TDR_Firmware)
-project(TDR_Firmware C CXX ASM)
+# 定义你的工程名字 (随意改，这里叫 Segma-delat DAC)
+project(Segma-delat_DAC C CXX ASM)
 
 # 1. 告诉 CMake 你的头文件 (.h) 都在哪里
 # (后面写 C 代码时，#include 就不需要写一长串路径了)
@@ -24,7 +24,7 @@ include_directories(
 file(GLOB_RECURSE SOURCES 
     # 包含 library 目录下的所有 C/C++/汇编 源文件
     "library/libraries/cmsis/cm3/core_support/gmd/*.c"
-    "library/libraries/cmsis/cm3/device_support/startup/gmd/*.s"
+    "library/libraries/cmsis/cm3/device_support/startup/gmd/*.S"
     "library/libraries/cmsis/cm3/device_support/*.c"
     "library/libraries/drivers/src/*.c"
     "library/template/*.c"

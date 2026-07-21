@@ -1,3 +1,0 @@
-F:/_git_project/Panguan-Z-Pen/V1/ARM_code/build/CMakeFiles/TDR_Firmware.elf.dir
-F:/_git_project/Panguan-Z-Pen/V1/ARM_code/build/CMakeFiles/edit_cache.dir
-F:/_git_project/Panguan-Z-Pen/V1/ARM_code/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,27 @@
+Reading netlist file: "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\gwsynthesis\Sigma_delta_DAC.vg"
+Parsing netlist file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\gwsynthesis\Sigma_delta_DAC.vg" completed
+Processing netlist completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\pnr\Sigma_delta_DAC.power.html" completed
+Generate file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\pnr\Sigma_delta_DAC.pin.html" completed
+Generate file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\pnr\Sigma_delta_DAC.rpt.html" completed
+Generate file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\pnr\Sigma_delta_DAC.rpt.txt" completed
+Generate file "F:\_git_project\GW1NSR-4C_PWM_based_DAC\FPAG_logic\Sigma_delta_DAC\impl\pnr\Sigma_delta_DAC.tr.html" completed
+Tue Jul 21 10:31:40 2026
+

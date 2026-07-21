@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="199" Lut="183" Bsram="8" T_Register="332(199)" T_Alu="96(0)" T_Lut="184(183)" T_Bsram="9(8)">
+ <SubModule name="clock_pll"/>
+ <SubModule name="DAC_Wave_data" Bsram="1" T_Bsram="1(1)"/>
+ <SubModule name="dds1" Register="96" Alu="64" T_Register="96(96)" T_Alu="64(64)"/>
+ <SubModule name="dac1" Register="37" Alu="32" Lut="1" T_Register="37(37)" T_Alu="32(32)" T_Lut="1(1)"/>
+</Module>
